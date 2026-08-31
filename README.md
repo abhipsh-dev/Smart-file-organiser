@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # System File Organiser for Windows
 
 A Python automation tool that automatically organizes messy folders by identifying files and moving them into appropriate directories.
@@ -170,3 +171,6 @@ The organizer recognizes these file types:
 ---
 
 *Organize your files with confidence - knowing you can always undo if needed!*
+=======
+# -Smart-file-organiser
+>>>>>>> 1d4104a531fa39008a1a501939cba62275cba4d6
